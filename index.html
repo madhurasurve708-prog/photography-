@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lensara — Find Photographers in Malvan</title>
+  <meta name="description" content="Discover photographers in Malvan and across Sindhudurg. Explore portfolios, compare services and contact the right photographer for your wedding, pre-wedding shoot or celebration.">
+  <meta name="theme-color" content="#F4F1EB">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%23211E1A'/%3E%3Ccircle cx='20' cy='20' r='16.5' fill='none' stroke='%23B99A63' stroke-width='1'/%3E%3Cpath d='M24.50 22.60L24.50 35.87 M20.00 25.20L8.50 31.84 M15.50 22.60L4.00 15.96 M15.50 17.40L15.50 4.13 M20.00 14.80L31.50 8.16 M24.50 17.40L36.00 24.04' stroke='%23B99A63' stroke-width='1.5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M24.50 22.60L20.00 25.20L15.50 22.60L15.50 17.40L20.00 14.80L24.50 17.40Z' fill='%23F4F1EB'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- Icon sprite (referenced with <use href="#i-name">) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-logo" viewBox="0 0 40 40">
+        <circle cx="20" cy="20" r="19" fill="currentColor"/>
+        <circle cx="20" cy="20" r="16.5" fill="none" stroke="#B99A63" stroke-width="1"/>
+        <path d="M24.50 22.60L24.50 35.87 M20.00 25.20L8.50 31.84 M15.50 22.60L4.00 15.96 M15.50 17.40L15.50 4.13 M20.00 14.80L31.50 8.16 M24.50 17.40L36.00 24.04" stroke="#B99A63" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+        <path d="M24.50 22.60L20.00 25.20L15.50 22.60L15.50 17.40L20.00 14.80L24.50 17.40Z" fill="var(--hole, #F4F1EB)"/>
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1L3.5 8.5M3.5 3.5v5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M21 16.9v2.6a1.8 1.8 0 0 1-2 1.8 17.8 17.8 0 0 1-7.7-2.7 17.5 17.5 0 0 1-5.4-5.4A17.8 17.8 0 0 1 3.2 5a1.8 1.8 0 0 1 1.8-2h2.6a1.8 1.8 0 0 1 1.8 1.5c.1.9.4 1.8.7 2.6a1.8 1.8 0 0 1-.4 1.9L8.6 9.2a14.4 14.4 0 0 0 5.4 5.4l1.2-1.1a1.8 1.8 0 0 1 1.9-.4c.8.3 1.7.6 2.6.7a1.8 1.8 0 0 1 1.5 1.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.15-1.8-.9-2.06-1-.28-.1-.48-.15-.68.15-.2.3-.78.98-.95 1.18-.18.2-.35.22-.65.08-.3-.16-1.27-.47-2.42-1.5a9 9 0 0 1-1.68-2.08c-.18-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.24-.24-.59-.49-.5-.68-.52h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.03-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.24 5.14 4.55.72.3 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.09 1.78-.73 2.03-1.43.25-.7.25-1.3.18-1.43-.08-.12-.28-.2-.58-.35zM12 2a10 10 0 0 0-8.66 15L2 22l5.14-1.35A10 10 0 1 0 12 2z" fill="currentColor"/></symbol>
+      <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M15.8 8.2l-2.2 5.4-5.4 2.2 2.2-5.4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+      <symbol id="i-images" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="9" cy="10" r="1.6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 17l5-4.5 3.5 3 3-2.5L20 16.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 12a7.5 7.5 0 0 1-11 6.6L4 20l1.4-4.6A7.5 7.5 0 1 1 20 12z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    </defs>
+  </svg>
+
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- =========================================================
+       HEADER
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="./" class="brand" id="nav-brand-logo" aria-label="Lensara home">
+        <svg class="brand-mark" width="44" height="44" aria-hidden="true"><use href="#i-logo"/></svg>
+        <span class="brand-word">Lensara</span>
+      </a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="./" class="nav-link" id="nav-link-home" aria-current="page">Home</a></li>
+          <li><a href="#photographers" class="nav-link" id="nav-link-find">Photographers</a></li>
+        </ul>
+        <button type="button" class="btn btn-outline btn-sm nav-cta" id="nav-btn-list-business">Join as a Photographer</button>
+      </nav>
+
+      <button type="button" class="nav-toggle" id="btn-mobile-nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu-drawer">
+        <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-menu-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="./" class="drawer-link" id="m-nav-home" aria-current="page">Home</a>
+        <a href="#photographers" class="drawer-link" id="m-nav-find">Photographers</a>
+        <button type="button" class="btn btn-dark btn-block" id="m-btn-list-business">Join as a Photographer</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <!-- =========================================================
+         VIEW 1: HOME
+         ========================================================= -->
+    <div id="view-homepage">
+
+      <!-- HERO -->
+      <section class="hero" id="hero-section" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Photographer discovery in Malvan</p>
+            <h1 class="hero-title" id="hero-title">
+              Every Moment<br>Deserves <em>Elegance.</em>
+            </h1>
+            <p class="hero-lede">Discover talented photographers in Malvan. Explore their work, compare services, and find the right person to capture your special moments.</p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-dark btn-lg" id="btn-hero-find">
+                Find Photographers
+                <svg class="icon btn-arrow" width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg>
+              </button>
+              <a href="#how-it-works-section" class="text-link" id="link-how-it-works">See how it works</a>
+            </div>
+            <p class="hero-note">
+              <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg>
+              Contact photographers directly by WhatsApp or phone. No sign-up needed.
+            </p>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-frame" aria-hidden="true"></div>
+            <div class="hero-arch">
+              <img src="assets/images/hero-wedding.jpg" alt="A candid wedding moment on the Konkan coast" fetchpriority="high" decoding="async">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CATEGORY GALLERY -->
+      <section class="categories" id="occasions-section" aria-labelledby="categories-title">
+        <div class="container section-head section-head-row">
+          <div>
+            <h2 class="section-title" id="categories-title">Browse by category</h2>
+            <p class="section-sub">Choose the kind of shoot you need and see who covers it.</p>
+          </div>
+          <div class="scroll-btns" aria-label="Scroll categories">
+            <button type="button" class="icon-btn" id="cat-prev" aria-label="Scroll categories left">
+              <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+            </button>
+            <button type="button" class="icon-btn" id="cat-next" aria-label="Scroll categories right">
+              <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="cat-track" id="occasions-grid-container" role="group" aria-label="Photography categories">
+          <!-- Rendered from data.js -->
+        </div>
+      </section>
+
+      <!-- FEATURED PHOTOGRAPHERS + FINDER -->
+      <section class="section" id="photographers-section" aria-labelledby="featured-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title" id="featured-title">Photographers worth discovering</h2>
+            <p class="section-sub">Portfolios, services and starting prices in one place, so you can compare before you reach out.</p>
+          </div>
+
+          <form class="finder" id="home-finder" aria-label="Find photographers">
+            <div class="finder-field">
+              <label for="hero-search-location">Location</label>
+              <select id="hero-search-location" class="select"></select>
+            </div>
+            <div class="finder-field">
+              <label for="hero-search-occasion">Category</label>
+              <select id="hero-search-occasion" class="select"></select>
+            </div>
+            <button type="submit" class="btn btn-dark" id="btn-hero-search">
+              <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-search"/></svg>
+              Search
+            </button>
+          </form>
+
+          <div class="p-grid" id="home-photographers-container"></div>
+
+          <div class="center-row">
+            <button type="button" class="btn btn-outline" id="btn-see-all-photographers">
+              Browse all photographers
+              <svg class="icon btn-arrow" width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </button>
+          </div>
+          <p class="sample-note">Profiles marked “Sample” are demo content for development. Names, prices and contact details are placeholders.</p>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section class="section section-tint" id="how-it-works-section" aria-labelledby="how-title">
+        <div class="container">
+          <div class="section-head section-head-center">
+            <h2 class="section-title" id="how-title">How Lensara works</h2>
+            <p class="section-sub">Three steps from searching to talking with your photographer.</p>
+          </div>
+          <ol class="steps">
+            <li class="step">
+              <span class="step-icon"><svg class="icon" width="26" height="26" aria-hidden="true"><use href="#i-compass"/></svg></span>
+              <span class="step-count">Step 1</span>
+              <h3 class="step-title">Discover photographers</h3>
+              <p class="step-text">Search by town and category to see photographers who cover your kind of event.</p>
+            </li>
+            <li class="step">
+              <span class="step-icon"><svg class="icon" width="26" height="26" aria-hidden="true"><use href="#i-images"/></svg></span>
+              <span class="step-count">Step 2</span>
+              <h3 class="step-title">Explore portfolios and services</h3>
+              <p class="step-text">Look through their work, see what each package includes and check the starting price.</p>
+            </li>
+            <li class="step">
+              <span class="step-icon"><svg class="icon" width="26" height="26" aria-hidden="true"><use href="#i-chat"/></svg></span>
+              <span class="step-count">Step 3</span>
+              <h3 class="step-title">Contact your favourite</h3>
+              <p class="step-text">Message or call the photographer directly to discuss your date and requirements.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- PHOTOGRAPHER CTA -->
+      <section class="section" id="for-photographers-section" aria-labelledby="join-title">
+        <div class="container">
+          <div class="join">
+            <div class="join-copy">
+              <h2 class="join-title" id="join-title">Your Work Deserves<br>to Be <em>Discovered.</em></h2>
+              <p class="join-text">Showcase your portfolio and services, and reach people in Malvan who are looking for a photographer for their next occasion.</p>
+              <button type="button" class="btn btn-light btn-lg" id="btn-banner-list-business">Join as a Photographer</button>
+            </div>
+            <ul class="join-list">
+              <li><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>Present your best work in a portfolio page</li>
+              <li><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>List your services and starting price</li>
+              <li><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>Receive enquiries directly by WhatsApp or phone</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+    </div><!-- /view-homepage -->
+
+    <!-- =========================================================
+         VIEW 2: PHOTOGRAPHER DIRECTORY
+         ========================================================= -->
+    <div id="view-search" class="search-view" hidden>
+      <div class="container">
+        <div class="search-head">
+          <button type="button" class="back-link" id="btn-back-to-home">
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+            Back to home
+          </button>
+          <h1 class="page-title" id="search-title" tabindex="-1">Find a photographer</h1>
+          <p class="section-sub">Filter by town, category and budget, then open a portfolio to see the full details.</p>
+        </div>
+
+        <div class="pills" id="search-town-pills" role="group" aria-label="Quick town filter"></div>
+
+        <div class="filter-bar">
+          <div class="filter-fields">
+            <div class="finder-field">
+              <label for="filter-location">Location</label>
+              <select id="filter-location" class="select"></select>
+            </div>
+            <div class="finder-field">
+              <label for="filter-occasion">Category</label>
+              <select id="filter-occasion" class="select"></select>
+            </div>
+            <div class="finder-field">
+              <label for="filter-budget">Budget</label>
+              <select id="filter-budget" class="select">
+                <option value="">Any budget</option>
+                <option value="under10k">Under ₹10,000</option>
+                <option value="10k-20k">₹10,000 to ₹20,000</option>
+                <option value="above20k">Above ₹20,000</option>
+              </select>
+            </div>
+          </div>
+          <button type="button" class="btn btn-ghost" id="btn-reset-filters">
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-reset"/></svg>
+            Clear filters
+          </button>
+        </div>
+
+        <p class="results-count" id="results-count-text" role="status" aria-live="polite"></p>
+
+        <div class="p-grid" id="search-results-grid"></div>
+
+        <div id="search-empty-state" class="empty" hidden>
+          <h2 class="empty-title">No photographers match these filters yet</h2>
+          <p class="empty-text">Try a different town or category. Lensara is just getting started, and more photographers are joining.</p>
+          <div class="empty-actions">
+            <button type="button" class="btn btn-dark" id="btn-empty-clear-filters">Show all photographers</button>
+            <button type="button" class="btn btn-outline" id="btn-empty-join">Join as a Photographer</button>
+          </div>
+        </div>
+      </div>
+    </div><!-- /view-search -->
+
+    <!-- =========================================================
+         VIEW 3: JOIN AS A PHOTOGRAPHER
+         ========================================================= -->
+    <div id="view-join" class="join-view" hidden>
+      <div class="container">
+        <button type="button" class="back-link" id="btn-join-back">
+          <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+          Back to home
+        </button>
+
+        <div class="join-page">
+          <div class="join-intro">
+            <h1 class="page-title" id="join-page-title" tabindex="-1">List your studio on Lensara</h1>
+            <p class="section-sub">Showcase your portfolio and reach clients across Malvan looking for a photographer.</p>
+
+            <ol class="join-steps">
+              <li>
+                <strong>Tell us about your studio</strong>
+                <p>Share your specialties, location, and starting pricing.</p>
+              </li>
+              <li>
+                <strong>Appear in the directory</strong>
+                <p>Get listed in our Malvan and Sindhudurg search results.</p>
+              </li>
+              <li>
+                <strong>Get enquiries directly</strong>
+                <p>Clients contact you directly via WhatsApp or phone call.</p>
+              </li>
+            </ol>
+
+            <div class="join-preview-block">
+              <p class="join-preview-label">Your listing preview</p>
+              <div id="join-preview" class="join-preview" aria-label="Your listing preview" inert></div>
+            </div>
+          </div>
+
+          <div class="join-card">
+            <h2 class="join-card-title">Studio details</h2>
+            <form id="register-photographer-form">
+              <div class="field">
+                <label for="reg-name">Photographer or studio name *</label>
+                <input type="text" id="reg-name" class="input" placeholder="e.g. Konkan Memories Studio" required>
+              </div>
+
+              <div class="field">
+                <label for="reg-town">Town *</label>
+                <select id="reg-town" class="select" required></select>
+              </div>
+
+              <fieldset class="field fieldset">
+                <legend>What do you photograph? *</legend>
+                <div class="check-grid" id="reg-categories"></div>
+                <p class="field-error" id="reg-categories-error" role="alert" hidden>Choose at least one category.</p>
+              </fieldset>
+
+              <div class="field">
+                <label for="reg-services">Services you offer (optional)</label>
+                <input type="text" id="reg-services" class="input" placeholder="e.g. Candid shoots, albums, drone coverage">
+              </div>
+
+              <div class="form-grid">
+                <div class="field">
+                  <label for="reg-phone">Phone number *</label>
+                  <input type="tel" id="reg-phone" class="input" placeholder="e.g. 9822012345" autocomplete="tel" inputmode="tel" pattern="[0-9+\s\-]{10,16}" title="Enter a valid phone number, at least 10 digits" required>
+                </div>
+                <div class="field">
+                  <label for="reg-whatsapp">WhatsApp number *</label>
+                  <input type="tel" id="reg-whatsapp" class="input" placeholder="e.g. 9822012345" inputmode="tel" pattern="[0-9+\s\-]{10,16}" title="Enter a valid WhatsApp number, at least 10 digits" required>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="reg-price">Starting price (optional)</label>
+                <input type="text" id="reg-price" class="input" placeholder="e.g. ₹10,000">
+              </div>
+
+              <div class="field">
+                <label for="reg-image-select">Placeholder cover photo</label>
+                <select id="reg-image-select" class="select">
+                  <option value="assets/images/sample-bride.jpg">Bridal portrait</option>
+                  <option value="assets/images/cat-prewedding.jpg">Beach pre-wedding</option>
+                  <option value="assets/images/sample-heritage.jpg">Heritage palace shoot</option>
+                  <option value="assets/images/cat-family-event.jpg">Family and birthday event</option>
+                  <option value="assets/images/cat-engagement.jpg">Engagement ceremony</option>
+                </select>
+                <p class="field-hint">Photo upload isn’t available yet. Choose a placeholder for now.</p>
+              </div>
+
+              <button type="submit" class="btn btn-dark btn-lg btn-block">Save my listing</button>
+              <p class="join-form-note">Your details are saved in this browser only until Lensara has a live backend.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div><!-- /view-join -->
+
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="./" class="brand" id="footer-brand-logo" aria-label="Lensara home">
+          <svg class="brand-mark" width="40" height="40" aria-hidden="true"><use href="#i-logo"/></svg>
+          <span class="brand-word">Lensara</span>
+        </a>
+        <p class="footer-tag">Photography discovery, starting in Malvan.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="./" id="footer-link-home">Home</a></li>
+        <li><a href="#photographers" id="footer-link-find">Browse Photographers</a></li>
+        <li><button type="button" class="footer-btn" id="footer-link-join">Join as a Photographer</button></li>
+      </ul>
+    </div>
+    <div class="container footer-bottom">© 2026 Lensara. Malvan, Maharashtra, India.</div>
+  </footer>
+
+  <!-- =========================================================
+       MODAL: PHOTOGRAPHER PROFILE
+       ========================================================= -->
+  <div class="overlay" id="profile-modal" role="dialog" aria-modal="true" aria-labelledby="modal-studio-name" aria-hidden="true">
+    <div class="modal">
+      <button type="button" class="modal-close" id="btn-close-profile-modal" aria-label="Close profile" data-close>
+        <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+
+      <div class="modal-banner"><img src="assets/images/hero-wedding.jpg" alt="" id="modal-banner-img"></div>
+
+      <div class="modal-head">
+        <div class="modal-title-row">
+          <div>
+            <h2 class="modal-title" id="modal-studio-name">Studio name</h2>
+            <div class="chips" id="modal-meta-chips"></div>
+          </div>
+          <div class="modal-price" id="modal-price-block">
+            <span class="label">Starting at</span>
+            <strong id="modal-price-value"></strong>
+          </div>
+        </div>
+        <div class="modal-contact">
+          <a href="#" target="_blank" rel="noopener" class="btn btn-dark" id="btn-modal-whatsapp">
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+            Message on WhatsApp
+          </a>
+          <a href="#" class="btn btn-outline" id="btn-modal-phone">
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-phone"/></svg>
+            <span id="modal-phone-text">Call studio</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <section>
+          <h3 class="modal-h">About</h3>
+          <p class="modal-about" id="modal-about-text"></p>
+          <p class="modal-areas"><strong>Service areas:</strong> <span id="modal-service-areas"></span></p>
+        </section>
+
+        <section>
+          <h3 class="modal-h">Portfolio</h3>
+          <div class="gallery" id="modal-gallery-grid"></div>
+        </section>
+
+        <section>
+          <h3 class="modal-h">Services</h3>
+          <ul class="service-list" id="modal-services-list"></ul>
+        </section>
+
+        <section id="modal-packages-section">
+          <h3 class="modal-h">Packages and pricing</h3>
+          <div class="packages" id="modal-packages-grid"></div>
+        </section>
+
+        <section class="enquiry">
+          <h3 class="modal-h">Send an enquiry</h3>
+          <p class="enquiry-help">Share a few details and we’ll open WhatsApp with your message ready to send to this photographer.</p>
+          <form id="enquiry-form">
+            <div class="form-grid">
+              <div class="field">
+                <label for="enquiry-name">Your name</label>
+                <input type="text" id="enquiry-name" class="input" placeholder="e.g. Rahul Sawant" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="enquiry-event-type">Event type</label>
+                <select id="enquiry-event-type" class="select"></select>
+              </div>
+              <div class="field">
+                <label for="enquiry-date">Event date</label>
+                <input type="date" id="enquiry-date" class="input">
+              </div>
+              <div class="field">
+                <label for="enquiry-location">Event location</label>
+                <input type="text" id="enquiry-location" class="input" placeholder="e.g. Malvan">
+              </div>
+              <div class="field field-full">
+                <label for="enquiry-budget">Approximate budget (optional)</label>
+                <input type="text" id="enquiry-budget" class="input" placeholder="e.g. ₹15,000 to ₹20,000">
+              </div>
+              <div class="field field-full">
+                <label for="enquiry-message">Message (optional)</label>
+                <textarea id="enquiry-message" class="input textarea" placeholder="Timings, number of guests, style you like…"></textarea>
+              </div>
+              <div class="field-full">
+                <button type="submit" class="btn btn-dark btn-block">
+                  <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  Continue on WhatsApp
+                </button>
+              </div>
+            </div>
+          </form>
+        </section>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- LIGHTBOX -->
+  <div class="overlay overlay-dark" id="lightbox-overlay" role="dialog" aria-modal="true" aria-label="Photo preview" aria-hidden="true">
+    <button type="button" class="modal-close modal-close-light" id="btn-close-lightbox" aria-label="Close photo" data-close>
+      <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-close"/></svg>
+    </button>
+    <img src="" alt="" id="lightbox-img" class="lightbox-img">
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast-msg" role="status" aria-live="polite">
+    <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>
+    <span id="toast-text"></span>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
