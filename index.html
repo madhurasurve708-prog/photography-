@@ -37,6 +37,7 @@
       <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M15.8 8.2l-2.2 5.4-5.4 2.2 2.2-5.4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
       <symbol id="i-images" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="9" cy="10" r="1.6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 17l5-4.5 3.5 3 3-2.5L20 16.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></symbol>
       <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 12a7.5 7.5 0 0 1-11 6.6L4 20l1.4-4.6A7.5 7.5 0 1 1 20 12z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+      <symbol id="i-camera-3d" viewBox="0 0 24 24"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5H8l1.2-1.8A1.5 1.5 0 0 1 10.45 2.5h3.1a1.5 1.5 0 0 1 1.25.7L16 5h1.5A2.5 2.5 0 0 1 20 7.5v9A2.5 2.5 0 0 1 17.5 19h-11A2.5 2.5 0 0 1 4 16.5v-9z" fill="currentColor" opacity=".16" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="16.8" cy="8.2" r=".9" fill="currentColor"/></symbol>
     </defs>
   </svg>
 
@@ -83,6 +84,14 @@
 
       <!-- HERO -->
       <section class="hero" id="hero-section" aria-labelledby="hero-title">
+        <div class="hero-falling-cameras" aria-hidden="true">
+          <span class="fall-cam fall-cam-1"><svg class="icon" width="28" height="28"><use href="#i-camera-3d"/></svg></span>
+          <span class="fall-cam fall-cam-2"><svg class="icon" width="22" height="22"><use href="#i-camera-3d"/></svg></span>
+          <span class="fall-cam fall-cam-3"><svg class="icon" width="32" height="32"><use href="#i-camera-3d"/></svg></span>
+          <span class="fall-cam fall-cam-4"><svg class="icon" width="24" height="24"><use href="#i-camera-3d"/></svg></span>
+          <span class="fall-cam fall-cam-5"><svg class="icon" width="26" height="26"><use href="#i-camera-3d"/></svg></span>
+          <span class="fall-cam fall-cam-6"><svg class="icon" width="20" height="20"><use href="#i-camera-3d"/></svg></span>
+        </div>
         <div class="container hero-grid">
           <div class="hero-copy">
             <p class="eyebrow">Photographer discovery in Malvan</p>
@@ -107,6 +116,38 @@
             <div class="hero-frame" aria-hidden="true"></div>
             <div class="hero-arch">
               <img src="assets/images/hero-wedding.jpg" alt="A candid wedding moment on the Konkan coast" fetchpriority="high" decoding="async">
+            </div>
+            <div class="cam-3d-stage" aria-hidden="true">
+              <div class="cam-drop">
+                <div class="cam-body">
+                  <div class="cam-face cam-face-front">
+                    <span class="cam-viewfinder"></span>
+                    <span class="cam-flash"></span>
+                    <span class="cam-grip"></span>
+                    <span class="cam-lens">
+                      <span class="cam-lens-ring">
+                        <span class="cam-lens-glass"></span>
+                      </span>
+                    </span>
+                  </div>
+                  <div class="cam-face cam-face-back">
+                    <span class="cam-screen"></span>
+                  </div>
+                  <div class="cam-face cam-face-left">
+                    <span class="cam-lug"></span>
+                  </div>
+                  <div class="cam-face cam-face-right">
+                    <span class="cam-lug"></span>
+                  </div>
+                  <div class="cam-face cam-face-top">
+                    <span class="cam-shutter"></span>
+                    <span class="cam-dial"></span>
+                    <span class="cam-shoe"></span>
+                  </div>
+                  <div class="cam-face cam-face-bottom"></div>
+                </div>
+              </div>
+              <div class="cam-shadow"></div>
             </div>
           </div>
         </div>
